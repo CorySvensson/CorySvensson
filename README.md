@@ -1,8 +1,8 @@
 # Cory Svensson
 
-Computer engineer and independent researcher. I build open tools and letter-by-letter editions for reading Sanskrit texts in the original, including the code systems that tantric texts use to conceal their mantras.
+Computer engineer and independent researcher. I build open tools and letter-by-letter editions for reading Sanskrit texts in the original, including the letter codes (mantroddhāra) in which tantric texts record their mantras.
 
-Much of India's textual inheritance is scattered, damaged, badly edited or locked behind licences. I want accurate texts back in the hands of the people who live by them, and the world to see clearly what these texts contain. Every claim states its evidence; credit goes to the tradition and to the scholars before me.
+Much of India's textual inheritance is scattered, hard to find in reliable digital form, or locked behind licences. I want accurate texts back in the hands of the people who live by them, and the world to see clearly what these texts contain. Every claim states its evidence; credit goes to the tradition and to the scholars before me.
 
 **Projects**
 - [Akṣara Editions](https://github.com/CorySvensson/sanskrit-akshara-editions): Sanskrit texts transcribed letter by letter from public-domain prints, free under CC BY 4.0.
